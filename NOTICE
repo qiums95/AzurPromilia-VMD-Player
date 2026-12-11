@@ -1,0 +1,75 @@
+AzurPromilia-VMD-Player
+Copyright (C) 2026 qiums95 and contributors
+
+This project is licensed under the GNU Affero General Public License,
+version 3 only (AGPL-3.0-only).  The full license text is in LICENSE.txt.
+
+Why "version 3 only" and not "or any later version": the retargeting layer in
+src/mmd/ is a derivative work of AGPL-3.0-only code (see below).  AGPL-3.0 does
+not allow a derivative of a "only" licensed work to be redistributed under a
+later version, so the combined work must stay AGPL-3.0-only.  Do not change
+LICENSE.txt; if you need different terms, replace src/mmd/ first.
+
+--------------------------------------------------------------------------------
+Derived works
+--------------------------------------------------------------------------------
+
+MMD retargeting layer -- src/mmd/*
+    Ported from the "Better Pose" plugin of the Cabbird project
+    (plugins/BetterPose: mmd_retarget.{cpp,hpp}, pose_math.hpp,
+    skeleton_filter.hpp, mmd_morph_map.hpp, mmd_camera.hpp, mmd_music.hpp,
+    assets/reference-*.json).
+    Copyright (C) Cabbird and contributors.
+    Licensed AGPL-3.0-only.
+    Modifications: namespace betterpose -> apmmd; host-SDK coupling removed;
+    include paths adjusted; file/thread plumbing adapted to this payload.
+
+--------------------------------------------------------------------------------
+Bundled third-party components
+--------------------------------------------------------------------------------
+
+Dear ImGui -- thirdparty/imgui/
+    MIT License.  Copyright (c) 2014-2026 Omar Cornut.
+    Full text: thirdparty/imgui/LICENSE.txt
+    (imstb_textedit.h / imstb_rectpack.h / imstb_truetype.h come from stb,
+     Public Domain / MIT, Copyright (c) 2017 Sean Barrett.)
+
+kiero -- thirdparty/kiero/
+    MIT License.  Copyright (c) 2014-2021 Rebzzel.
+    Full text: thirdparty/kiero/LICENSE
+
+MinHook -- thirdparty/minhook/
+    BSD 2-Clause License.  Copyright (C) 2009-2017 Tsuda Kageyu.
+    Full text: thirdparty/minhook/LICENSE.txt
+    src/hde/* -- Hacker Disassembler Engine, Copyright (c) 2008-2009
+    Vyacheslav Patkov, BSD-style license in the file headers.
+
+stb_image -- thirdparty/stb/stb_image.h
+    Public Domain (MIT alternative).  Copyright (c) 2017 Sean Barrett.
+    License text is at the end of the header.
+
+nlohmann/json -- thirdparty/nlohmann/json.hpp
+    MIT License.  Copyright (c) 2013-2023 Niels Lohmann.
+    SPDX-License-Identifier: MIT (see the header of the file).
+
+--------------------------------------------------------------------------------
+Assets
+--------------------------------------------------------------------------------
+
+assets/reference-*.json
+    Reference MMD skeletons (bone names, hierarchy, rest pose) derived from
+    specific MMD models (Miku, standard PMX, Endfield-Poser StandardRig).
+    The character usage policies of those models are independent of this
+    repository's license and must be checked separately before redistribution
+    or any commercial use.
+
+assets/azur_morph_map.json
+    BlendShape mapping produced by this project.
+
+--------------------------------------------------------------------------------
+Not included
+--------------------------------------------------------------------------------
+
+This repository contains no injector, loader, launcher or anti-cheat code.
+Whatever you use to load apmmd.dll is a separate work and is not covered by
+this notice or by this project's license.

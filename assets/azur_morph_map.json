@@ -1,0 +1,49 @@
+{
+  "_comment": "蓝色星原：旅谣 面部 BlendShape 映射表。mmd = VMD 表情名（Shift-JIS 解码后的日文原文），targets = 游戏 BlendShape 名，scale = 权重倍率。",
+  "_shapes": {
+    "mouth": ["mouth_a", "mouth_none", "mouth_big", "mouth_o", "mouth_i", "mouth_sad", "mouth_anger", "mouth_happy", "mouth_smile", "mouth_amaze", "mouth_daily", "mouth_bighappy", "talk_a", "talk_o", "talk_i", "talk_e", "talk_u", "talk_smile", "talk_sad"],
+    "eyelash": ["eyelash_close_l", "eyelash_close_r", "eyelash_none_l", "eyelash_none_r", "eyelash_wink_l", "eyelash_wink_r", "eyelash_up_l", "eyelash_up_r", "eyelash_down_l", "eyelash_down_r", "eyelash_anger", "eyelash_squint"],
+    "eyebrow": ["eyebrow_anger", "eyebrow_happy", "eyebrow_level", "eyebrow_sad"]
+  },
+  "neutral": ["mouth_daily"],
+  "morphs": [
+    { "mmd": "まばたき", "targets": ["eyelash_close_l", "eyelash_close_r"], "scale": 1.0 },
+    { "mmd": "まばたき２", "targets": ["eyelash_close_l", "eyelash_close_r"], "scale": 1.0 },
+    { "mmd": "ウィンク", "targets": ["eyelash_wink_l"], "scale": 1.0 },
+    { "mmd": "ウィンク２", "targets": ["eyelash_wink_l"], "scale": 1.0 },
+    { "mmd": "ウィンク右", "targets": ["eyelash_wink_r"], "scale": 1.0 },
+    { "mmd": "ウィンク２右", "targets": ["eyelash_wink_r"], "scale": 1.0 },
+    { "mmd": "ｳｨﾝｸ２右", "targets": ["eyelash_wink_r"], "scale": 1.0 },
+    { "mmd": "笑い", "targets": ["eyelash_squint"], "scale": 0.8 },
+    { "mmd": "じと目", "targets": ["eyelash_squint"], "scale": 1.0 },
+    { "mmd": "びっくり", "targets": ["eyelash_up_l", "eyelash_up_r"], "scale": 0.8 },
+    { "mmd": "なごみ", "targets": ["eyelash_down_l", "eyelash_down_r"], "scale": 0.6 },
+
+    { "mmd": "真面目", "targets": ["eyebrow_level"], "scale": 0.8 },
+    { "mmd": "怒り眉", "targets": ["eyebrow_anger"], "scale": 1.0 },
+    { "mmd": "困る", "targets": ["eyebrow_sad", "mouth_sad"], "scale": 0.8 },
+    { "mmd": "悲しい", "targets": ["eyebrow_sad", "mouth_sad"], "scale": 1.0 },
+    { "mmd": "にこり", "targets": ["eyebrow_happy", "mouth_smile"], "scale": 0.9 },
+    { "mmd": "にっこり", "targets": ["mouth_happy", "eyebrow_happy"], "scale": 1.0 },
+    { "mmd": "にやり", "targets": ["mouth_smile"], "scale": 1.0 },
+    { "mmd": "怒り", "targets": ["eyebrow_anger", "mouth_anger"], "scale": 0.9 },
+
+    { "mmd": "あ", "targets": ["mouth_a"], "scale": 1.0 },
+    { "mmd": "あ２", "targets": ["mouth_big"], "scale": 0.85 },
+    { "mmd": "い", "targets": ["mouth_i"], "scale": 1.0 },
+    { "mmd": "う", "targets": ["talk_u"], "scale": 1.0 },
+    { "mmd": "え", "targets": ["talk_e"], "scale": 1.0 },
+    { "mmd": "お", "targets": ["mouth_o"], "scale": 1.0 },
+    { "mmd": "ワ", "targets": ["mouth_big"], "scale": 0.9 },
+    { "mmd": "ω", "targets": ["mouth_smile"], "scale": 0.8 },
+    { "mmd": "▲", "targets": ["mouth_anger"], "scale": 1.0 },
+    { "mmd": "∧", "targets": ["mouth_sad"], "scale": 1.0 },
+    { "mmd": "口角上げ", "targets": ["mouth_smile"], "scale": 0.85 },
+    { "mmd": "口角下げ", "targets": ["mouth_sad"], "scale": 0.85 },
+    { "mmd": "口広げ", "targets": ["mouth_big"], "scale": 0.8 },
+
+    { "mmd": "照れ", "targets": [], "scale": 1.0 },
+    { "mmd": "ぺろっ", "targets": [], "scale": 1.0 },
+    { "mmd": "瞳小", "targets": [], "scale": 1.0 }
+  ]
+}

@@ -361,3 +361,42 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# ── AzurPromilia-VMD-Player ─────────────────────────────────────────────────
+# 构建产物
+build/
+dist/
+out/
+
+# CMake / VS 生成物
+CMakeCache.txt
+CMakeFiles/
+*.sln
+*.vcxproj
+*.vcxproj.*
+*.lib
+*.exp
+*.ilk
+*.map
+*.pdb
+*.obj
+*.dll
+*.exe
+
+# 日志 / 调试
+*.log
+*.dmp
+*.bmp
+
+# 反汇编 / dump 数据库（体积大，不入库）
+*.i64
+*.idb
+dumps/
+
+# 探针输出
+probe.json
+*.tmp
+
+# 编辑器
+.vscode/
+.idea/
